@@ -1,0 +1,42 @@
+Angle: 0 degree
+Base-case (az=0, el=90) max gain: 5.0291 dBi
+Measured-excitation max gain    : 5.0258 dBi
+
+Measured vs. ideal excitation (relative to element 1):
+    Element    IdealAmp    MeasuredAmp    IdealPhaseRelDeg    MeasuredPhaseRelDeg
+    _______    ________    ___________    ________________    ___________________
+
+       1          1          0.94895             0                        0      
+       2          1          0.94895             0                        0      
+       3          1          0.98702             0                  0.15998      
+       4          1          0.98702             0                  0.15998      
+
+-------------------------------------------------
+
+Angle: 30 degree
+Base-case (az=0, el=60) max gain: 5.2259 dBi
+Measured-excitation max gain    : 5.2651 dBi
+
+Measured vs. ideal excitation (relative to element 1):
+    Element    IdealAmp    MeasuredAmp    IdealPhaseRelDeg    MeasuredPhaseRelDeg
+    _______    ________    ___________    ________________    ___________________
+
+       1          1          0.98505                0                    0       
+       2          1          0.98505                0                    0       
+       3          1           0.9492           269.94               272.58       
+       4          1           0.9492           269.94               272.58       
+
+-------------------------------------------------
+
+Angle: 60 degree
+Base-case (az=0, el=30) max gain: 4.4349 dBi
+Measured-excitation max gain    : 4.5132 dBi
+
+Measured vs. ideal excitation (relative to element 1):
+    Element    IdealAmp    MeasuredAmp    IdealPhaseRelDeg    MeasuredPhaseRelDeg
+    _______    ________    ___________    ________________    ___________________
+
+       1          1          0.97285                0                    0       
+       2          1          0.97285                0                    0       
+       3          1          0.93944           204.01               206.26       
+       4          1          0.93944           204.01               206.26       
